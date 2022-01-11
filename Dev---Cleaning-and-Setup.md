@@ -1,5 +1,7 @@
 # Following WJ Documentation.
 
+This is just some recorded steps as I go. I won't be highlighting obvious details like creating file structures.
+
 ## Wabbajack First Run Setup 
 - Delete skyrim from steam.
 - Delete leftover skyrim files from steam common file folder.
