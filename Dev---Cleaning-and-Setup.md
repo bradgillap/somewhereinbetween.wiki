@@ -9,5 +9,6 @@ This is just some recorded steps as I go. I won't be highlighting obvious detail
 - Install skyrimse from steam.
 - backup unmodified fresh install via steam backup to save time later.
 - Use archive version from github for MO2. I grabbed [Mod.Organizer-2.4.4.7z](https://github.com/ModOrganizer2/modorganizer/releases/tag/v2.4.4).
+- Extract mo2 and open for the first time as a portable installation.
 
 
