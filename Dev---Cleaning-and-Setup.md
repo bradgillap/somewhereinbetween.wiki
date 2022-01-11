@@ -1,0 +1,8 @@
+# Following WJ Documentation.
+
+## Wabbajack First Run Setup 
+- Delete skyrim from steam.
+- Delete leftover skyrim files from steam common file folder.
+- Delete skyrim from mygames.
+- Use archive version from github for MO2. I grabbed [Mod.Organizer-2.4.4.7z](https://github.com/ModOrganizer2/modorganizer/releases/tag/v2.4.4).
+
