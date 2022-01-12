@@ -17,7 +17,6 @@ This is just some recorded steps as I go. I won't be highlighting obvious detail
 Whitelist in WJ is a bastard and also direct download isn't available from enbdev without headers. Here's the bloody meta.
 
 [General]
-
 directURLHeaders=Referer:http://enbdev.com/download_mod_tesskyrimse.htm
 
 directURL=http://enbdev.com/enbseries_skyrimse_v0466.zip
