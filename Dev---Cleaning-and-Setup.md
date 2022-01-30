@@ -18,18 +18,18 @@ Whitelist in WJ is a bastard and also direct download isn't available from enbde
 
 ### Meta example for enb
 
-`[General]
+`[General]`
 
-directURLHeaders=Referer:http://enbdev.com/download_mod_tesskyrimse.htm
+`directURLHeaders=Referer:http://enbdev.com/download_mod_tesskyrimse.htm`
 
-directURL=http://enbdev.com/enbseries_skyrimse_v0466.zip`
+`directURL=http://enbdev.com/enbseries_skyrimse_v0466.zip`
 
 ### Meta example for vector plexus
 
-`[General]
+`[General]`
 
-ips4Site=Vector Plexus
+`ips4Site=Vector Plexus`
 
-ips4Mod=283
+`ips4Mod=283`
 
-ips4File=High_Poly_Head_v1.4_(SE).zip`
+`ips4File=High_Poly_Head_v1.4_(SE).zip`
