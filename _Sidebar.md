@@ -3,4 +3,4 @@
 * [[3. Post Install Animations|3.PostInstall-Animations]]
 * [[4. Post Install LODs|4.PostInstall-LODs]]
 * [[5. Post Install Synthesis|5.PostInstall-Synthesis]]
-* [[6. Post Install ENB & Performance|6.PostInstall-ENB&amp;Performance]]
+* [[6. Post Install ENB & Performance|6.PostInstall-ENB-Performance]]
