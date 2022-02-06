@@ -1,4 +1,4 @@
-* [[1. Post Install  Mods Configuration|1.PostInstall-Mods-Config.md]]
+* [[1. Post Install  Mods Configuration|1.PostInstall-Mods-Config]]
 * [2. Post Install Physics]()
 * [3. Post Install Animations]()
 * [4. Post Install LODs]()
