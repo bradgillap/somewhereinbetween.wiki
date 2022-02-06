@@ -6,5 +6,3 @@
 [6. Post Install Additional Notes]()
 
 [S.I.B Authors Cut](SIB-Authors-Cut.md)
-
-asdfadf
