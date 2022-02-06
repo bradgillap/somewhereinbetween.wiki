@@ -1,8 +1,6 @@
 * [[1. Post Install  Mods Configuration|1.PostInstall-Mods-Config]]
-* [2. Post Install Physics]()
-* [3. Post Install Animations]()
-* [4. Post Install LODs]()
-* [5. Post Install Synthesis]()
-* [6. Post Install Additional Notes]()
-
-[S.I.B Authors Cut](SIB-Authors-Cut.md)
+* [[2. Post Install Physics|2.PostInstall-Physics]]
+* [[3. Post Install Animations|3.PostInstall-Animations]]
+* [[4. Post Install LODs|4.PostInstall-LODs]]
+* [[5. Post Install Synthesis|5.PostInstall-Synethesis]]
+* [[6. Post Install ENB & Performance|6.PostInstall-ENB&Performance]]
