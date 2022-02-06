@@ -2,7 +2,7 @@
 
 This is just some recorded steps as I go. I won't be highlighting obvious details like creating file structures.
 
-## Wabbajack First Run Setup 
+## Wabbajack First Run Setup
 
 Fantastic Wabbajack guide for first time setup with CC Content here.
 
