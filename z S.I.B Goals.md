@@ -8,3 +8,4 @@
 - [x] Try to keep the list updated with mod updates within a reasonable time frame.
 - [ ] Just really good documentation. Even if the project isn't perfect, it should be interesting or at least useful to read for users to apply to their own projects.
 - [ ] Continue to iterate bug fixes and nail down CTD's or issues as we go. Testing using fast run speeds and coc teleportation into cells. Unfortunately we don't have the dot net frameworks to troubleshoot but I'm already used to modding without it.
+- [ ] Maybe contribute back to writing some of Wabba's documentation. I think that I could make a pretty good go of it just watching what people seem to struggle with on discord.
